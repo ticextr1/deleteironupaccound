@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronUp | Hesap ve Veri Silme Talebi</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { 
+            background-color: #060608; /* IronUp Arka Plan */
+            color: #F0F0F6; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 40px 30px;
+            background-color: #0D0D12;
+            border: 1px solid #1E1E2A;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: 900;
+            margin-bottom: 20px;
+            letter-spacing: -0.5px;
+        }
+        .accent { color: #D4F542; } /* IronUp Neon Sarı */
+        h1 { font-size: 22px; margin-bottom: 15px; }
+        p { color: #5A5A72; font-size: 15px; margin-bottom: 20px; }
+        .steps {
+            background-color: #13131A;
+            padding: 20px;
+            border-radius: 16px;
+            margin-bottom: 25px;
+        }
+        .steps ul { list-style: none; }
+        .steps li { margin-bottom: 10px; color: #F0F0F6; font-size: 14px; display: flex; align-items: center; }
+        .steps li::before {
+            content: "•";
+            color: #D4F542;
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: -1em;
+        }
+        .btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+            background: linear-gradient(90deg, #D4F542, #AECF00);
+            color: #000;
+            padding: 16px;
+            text-decoration: none;
+            border-radius: 16px;
+            font-weight: 800;
+            font-size: 16px;
+            transition: opacity 0.2s;
+        }
+        .btn:hover { opacity: 0.85; }
+        .footer { text-align: center; margin-top: 30px; font-size: 12px; color: #5A5A72; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo">WORKOUT <span class="accent">OS</span></div>
+        <h1>Hesap ve Veri Silme Talebi</h1>
+        <p>IronUp uygulamasındaki hesabınızı ve ilişkili tüm kişisel verilerinizi (antrenman programları, vücut ölçüleri, adım verileri) kalıcı olarak silmek isterseniz, bu sayfadan talep oluşturabilirsiniz.</p>
+        
+        <div class="steps">
+            <ul>
+                <li>Aşağıdaki butona tıklayarak mail uygulamanızı açın.</li>
+                <li>Uygulamaya kayıt olduğunuz E-posta adresini mesaja ekleyin.</li>
+                <li>Talebinizi gönderin.</li>
+                <li>Verileriniz 7 iş günü içerisinde sistemlerimizden tamamen silinecektir.</li>
+            </ul>
+        </div>
+
+        <!-- Sihirli Mail Butonu -->
+        <a href="mailto:hatselmedia@gmail.com?subject=IronUp Hesap Silme Talebi&body=Merhaba,%0D%0A%0D%0AIronUp uygulamasındaki hesabımın ve tüm verilerimin kalıcı olarak silinmesini talep ediyorum.%0D%0A%0D%0AHesabıma Kayıtlı E-Posta Adresim: [LÜTFEN MAİL ADRESİNİZİ YAZIN]" class="btn">
+            SİLME TALEBİ GÖNDER
+        </a>
+    </div>
+
+    <div class="footer">
+        &copy; 2026 Hatsel Games / viraWeb. Tüm hakları saklıdır.
+    </div>
+
+</body>
+</html>
